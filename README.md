@@ -1,2 +1,2 @@
-Masih Pemula | "Prompt Matters A LOT"
+Masih Pemula | **Pemula Ambis**
 
